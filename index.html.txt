@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>上海交通大学林艳霞课题组 | 博士招生</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chosen Palette: Calm Harmony -->
+    <!-- Application Structure Plan: The application is designed as a single-page, vertical-scrolling site with a fixed navigation bar for intuitive access to key information. This structure breaks down the content of the recruitment poster into logical, digestible sections (Supervisor, Research, Strengths, Join Us), which is more engaging and user-friendly than a monolithic text document. The flow allows users to either explore sequentially or jump directly to their area of interest, facilitating quick information retrieval. This design prioritizes clarity and a modern, professional aesthetic suitable for attracting top-tier Ph.D. candidates. -->
+    <!-- Visualization & Content Choices: Information is presented using interactive cards with hover effects to highlight key areas like research directions and group strengths, making the content more dynamic. A structured two-column layout is used for the supervisor's profile to balance text and a placeholder for a photo. Icons (Unicode) are used to visually categorize information, enhancing scannability. The final "Join Us" section features a clear call-to-action with a JavaScript-powered "copy email" button to improve user experience. This approach transforms static text into an interactive, easy-to-navigate presentation. No charts are needed as the source is qualitative. Confirmed NO SVG/Mermaid. -->
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+            background-color: #f7fafc; /* Lighter Gray */
+        }
+        .active-nav {
+            color: #3b82f6; /* Blue-500 */
+            font-weight: 600;
+        }
+        .section-title {
+            font-size: 2.25rem;
+            font-weight: 700;
+            color: #1f2937; /* Gray-800 */
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        .card {
+            background-color: white;
+            border-radius: 0.75rem;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+            border: 1px solid #e5e7eb; /* Gray-200 */
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -2px rgb(0 0 0 / 0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <header id="header" class="bg-white/80 backdrop-blur-lg fixed top-0 left-0 right-0 z-50 shadow-sm transition-all duration-300">
+        <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <div class="text-xl font-bold text-gray-800">
+                林艳霞课题组
+            </div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#hero" class="nav-link text-gray-600 hover:text-blue-500">首页</a>
+                <a href="#supervisor" class="nav-link text-gray-600 hover:text-blue-500">导师简介</a>
+                <a href="#research" class="nav-link text-gray-600 hover:text-blue-500">研究方向</a>
+                <a href="#strengths" class="nav-link text-gray-600 hover:text-blue-500">课题组优势</a>
+                <a href="#join" class="nav-link text-gray-600 hover:text-blue-500">加入我们</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="min-h-screen flex items-center bg-white pt-16">
+            <div class="container mx-auto px-6 text-center">
+                <h1 class="text-4xl md:text-6xl font-extrabold text-gray-900 leading-tight mb-4">
+                    上海交通大学集成电路学院
+                </h1>
+                <h2 class="text-2xl md:text-3xl font-semibold text-blue-600 mb-8">
+                    下一代半导体技术课题组 | 博士招生
+                </h2>
+                <p class="max-w-3xl mx-auto text-lg text-gray-600 mb-10">
+                    欢迎加入我们，共同探索后摩尔时代的无限可能。本课题组致力于培养兼具学术前沿洞察与产业实践能力的复合型人才，期待与您携手，在“芯”的征程上创造未来！
+                </p>
+                <a href="#supervisor" class="bg-blue-600 text-white font-bold py-3 px-8 rounded-full hover:bg-blue-700 transition-colors duration-300 text-lg">
+                    了解更多
+                </a>
+            </div>
+        </section>
+
+        <section id="supervisor" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <h2 class="section-title">导师简介</h2>
+                <div class="card p-8 max-w-5xl mx-auto">
+                    <div class="grid md:grid-cols-3 gap-8 items-center">
+                        <div class="md:col-span-1 flex justify-center">
+                            <div class="w-48 h-48 bg-gray-200 rounded-full flex items-center justify-center text-gray-500">
+                                照片
+                            </div>
+                        </div>
+                        <div class="md:col-span-2">
+                            <h3 class="text-3xl font-bold text-gray-900 mb-2">林艳霞 <span class="text-xl font-normal text-gray-600">助理教授</span></h3>
+                            <p class="text-blue-600 font-medium mb-4">
+                                📧 yanxia.lin@sjtu.edu.cn <br>
+                                📍 上海市东川路800号电信群楼 1-511
+                            </p>
+                            <p class="text-base text-gray-700 leading-relaxed">
+                                2018年本科毕业于吉林大学，2023年于北京大学获得博士学位（师从彭练矛院士与张志勇教授）。研究成果曾发表于 <strong class="text-blue-600">Nature Electronics</strong> 等国际顶级期刊，并荣获北京市优秀博士论文、北京大学优秀博士论文等荣誉。
+                            </p>
+                            <p class="text-base text-gray-700 leading-relaxed mt-3">
+                                曾就职于比特大陆，担任器件与工艺总经理，负责先进节点（FinFET/GAAFET）的TCAD建模仿真与工艺定制设计，具备从器件理论到产业实践的全流程经验。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="research" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <h2 class="section-title">主要研究方向</h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="card p-6 text-center">
+                        <div class="text-5xl mb-4">🚀</div>
+                        <h3 class="text-xl font-bold mb-2">单片三维集成</h3>
+                        <p class="text-gray-600">研究硅基背电轨网络（BSPDN）、互补场效应晶体管（CFET）、碳基-硅基异质融合等工艺-器件-电路协同设计。</p>
+                    </div>
+                    <div class="card p-6 text-center">
+                        <div class="text-5xl mb-4">💻</div>
+                        <h3 class="text-xl font-bold mb-2">TCAD建模与器件物理</h3>
+                        <p class="text-gray-600">涵盖新型材料（如碳纳米管）与新颖器件架构的仿真、建模与性能优化。</p>
+                    </div>
+                    <div class="card p-6 text-center">
+                        <div class="text-5xl mb-4">🌌</div>
+                        <h3 class="text-xl font-bold mb-2">下一代半导体技术</h3>
+                        <p class="text-gray-600">探索高迁移率低维材料、超低功耗器件（如低温CMOS）、异质集成新平台等前沿领域。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="strengths" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <h2 class="section-title">课题组优势与资源</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="card p-6 flex items-start space-x-4">
+                        <div class="text-3xl">🏛️</div>
+                        <div>
+                            <h3 class="font-bold text-lg">国家级平台</h3>
+                            <p class="text-gray-600">依托射频异质异构集成全国重点实验室，具备国际一流科研条件。</p>
+                        </div>
+                    </div>
+                    <div class="card p-6 flex items-start space-x-4">
+                        <div class="text-3xl">🛠️</div>
+                        <div>
+                            <h3 class="font-bold text-lg">先进的设备</h3>
+                            <p class="text-gray-600">拥有先进的微纳加工平台、器件测试与仿真环境。</p>
+                        </div>
+                    </div>
+                    <div class="card p-6 flex items-start space-x-4">
+                        <div class="text-3xl">🤝</div>
+                        <div>
+                            <h3 class="font-bold text-lg">紧密的产业合作</h3>
+                            <p class="text-gray-600">与华为、中芯国际、比特大陆等头部企业保持紧密合作。</p>
+                        </div>
+                    </div>
+                     <div class="card p-6 flex items-start space-x-4">
+                        <div class="text-3xl">🧠</div>
+                        <div>
+                            <h3 class="font-bold text-lg">交叉学科机会</h3>
+                            <p class="text-gray-600">提供从材料、器件到电路与系统的全方位研究机会。</p>
+                        </div>
+                    </div>
+                    <div class="card p-6 flex items-start space-x-4">
+                        <div class="text-3xl">🌍</div>
+                        <div>
+                            <h3 class="font-bold text-lg">国际化视野</h3>
+                            <p class="text-gray-600">鼓励并支持学生参加国际顶级学术会议，与世界一流学者交流。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="join" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <h2 class="section-title">加入我们</h2>
+                <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-10">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-4 text-gray-800">招生要求</h3>
+                        <ul class="space-y-4">
+                            <li>
+                                <h4 class="font-semibold">招生专业</h4>
+                                <p class="text-gray-600">电子科学与技术、微电子学、物理学、材料科学与工程等相关专业。</p>
+                            </li>
+                            <li>
+                                <h4 class="font-semibold">基本要求</h4>
+                                <ul class="list-disc list-inside text-gray-600 space-y-1 pl-2">
+                                    <li>具备良好的英语读写能力</li>
+                                    <li>对科研有浓厚兴趣，能独立思考</li>
+                                    <li>拥有良好的团队合作精神</li>
+                                </ul>
+                            </li>
+                             <li>
+                                <h4 class="font-semibold">优先考虑</h4>
+                                <ul class="list-disc list-inside text-gray-600 space-y-1 pl-2">
+                                    <li>有半导体器件、微纳加工、TCAD仿真或电路设计经验者</li>
+                                    <li>在相关领域发表过高水平论文者</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="card p-8 bg-blue-50 border-blue-200">
+                        <h3 class="text-2xl font-bold mb-4 text-gray-800">联系我们</h3>
+                        <p class="text-gray-700 mb-4">热忱欢迎对我们研究方向感兴趣的同学与我联系！请将您的个人简历、成绩单及其他证明材料发送至我的邮箱。</p>
+                        <div class="relative">
+                            <input id="email-input" type="text" value="yanxia.lin@sjtu.edu.cn" readonly class="w-full bg-white p-3 pr-24 rounded-lg border border-gray-300">
+                            <button onclick="copyEmail()" id="copy-btn" class="absolute right-1 top-1 bottom-1 bg-blue-600 text-white px-4 rounded-md hover:bg-blue-700">复制</button>
+                        </div>
+                        <p class="text-sm text-gray-600 mt-4">
+                            <strong>邮件标题请注明:</strong> “2025硕士/博士申请-姓名-本科学校”
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 text-white py-6">
+        <div class="container mx-auto px-6 text-center text-gray-400">
+            <p>&copy; 2025 上海交通大学 林艳霞课题组. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function copyEmail() {
+            const emailInput = document.getElementById('email-input');
+            emailInput.select();
+            emailInput.setSelectionRange(0, 99999);
+            try {
+                document.execCommand('copy');
+                const copyBtn = document.getElementById('copy-btn');
+                const originalText = copyBtn.innerText;
+                copyBtn.innerText = '已复制!';
+                setTimeout(() => {
+                    copyBtn.innerText = originalText;
+                }, 2000);
+            } catch (err) {
+                console.error('无法复制邮箱: ', err);
+            }
+        }
+        
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('header');
+            if (window.scrollY > 50) {
+                header.classList.add('py-2');
+                header.classList.remove('py-3');
+            } else {
+                header.classList.add('py-3');
+                header.classList.remove('py-2');
+            }
+            
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.nav-link');
+            let currentSection = '';
+
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (pageYOffset >= sectionTop - 100) {
+                    currentSection = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active-nav');
+                if (link.getAttribute('href').substring(1) === currentSection) {
+                    link.classList.add('active-nav');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
